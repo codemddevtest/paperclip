@@ -1,0 +1,100 @@
+# Written by CodeMD (codemd.dev) on its own branch to run tests.
+name: CodeMD test run
+'on':
+  push:
+    branches:
+    - codemd-test-runs
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PAPERCLIP_BACKUP_CHECKPOINT_SOURCE_TEST_DATABASE_URL: postgres://paperclip:backup-qualification-fixture@127.0.0.1:5432/backup_source_test
+      PAPERCLIP_BACKUP_CHECKPOINT_RESTORE_TEST_DATABASE_URL: postgres://paperclip:backup-qualification-fixture@127.0.0.1:5432/backup_restore_test
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: paperclip
+          POSTGRES_PASSWORD: backup-qualification-fixture
+          POSTGRES_DB: backup_source_test
+        ports:
+        - 5432:5432
+        options: --health-cmd "pg_isready -U paperclip -d backup_source_test" --health-interval 5s --health-timeout 5s --health-retries 12
+    steps:
+    - uses: actions/checkout@v4
+    - uses: pnpm/action-setup@v4
+      with:
+        version: 9.15.4
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+        package-manager-cache: false
+      id: ci_setup_1
+      continue-on-error: true
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '>=24.11.0'
+      name: CodeMD setup (repository's javascript setup failed)
+      if: ${{ steps.ci_setup_1.outcome == 'failure' }}
+    - name: 'CodeMD: install dependencies'
+      working-directory: ${{ github.workspace }}
+      env:
+        TEST_CWD: packages/shared
+      run: |
+        install() {
+          if [ -f pnpm-lock.yaml ]; then corepack enable && pnpm install --frozen-lockfile
+          elif [ -f yarn.lock ]; then corepack enable && yarn install
+          elif [ -f package-lock.json ]; then npm ci
+          else npm install; fi
+        }
+        if [ -f package.json ] && [ ! -d node_modules ]; then install; fi
+        if [ -n "$TEST_CWD" ] && [ -f "$TEST_CWD/package.json" ] && [ ! -d "$TEST_CWD/node_modules" ]; then (cd "$TEST_CWD" && install); fi
+        if [ -f pnpm-workspace.yaml ] && [ -n "$TEST_CWD" ] && [ "$TEST_CWD" != "." ]; then
+          corepack enable >/dev/null 2>&1 || true
+          pnpm --filter "{./$TEST_CWD}^..." run --if-present build || echo "Building workspace dependencies failed; running the test anyway."
+        fi
+    - name: 'CodeMD test 1/6: packages/shared/src/feature-catalog.test.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 0
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 2/6: packages/shared/src/feature-catalog.test.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 1
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 3/6: server/src/__tests__/instance-settings-cloud-defaults.test.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 2
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 4/6: server/src/services/connectors/slack/setup/manager-grants.test.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 3
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 5/6: server/src/services/connectors/slack/setup/manager-grants.test.ts'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 4
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD test 6/6: server/src/services/__tests__'
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh 5
+      timeout-minutes: 10
+      continue-on-error: true
+    - name: 'CodeMD: determine test result'
+      if: always()
+      working-directory: ${{ github.workspace }}
+      run: bash .codemd/run-test.sh finalize
+    - name: 'CodeMD: keep coverage reports'
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: codemd-coverage-reports
+        path: codemd-reports
+        if-no-files-found: ignore
+        retention-days: 90

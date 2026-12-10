@@ -1,0 +1,105 @@
+{
+  "base_sha": "ed8a7d27b79f63ce8880369dc7e536a82cb58b22",
+  "change_source": "compare",
+  "changed_component_count": 4,
+  "changed_components": [
+    "doc",
+    "packages",
+    "server",
+    "tests"
+  ],
+  "changed_file_count": 8,
+  "changed_function_count": 1,
+  "changed_functions": [
+    "manager-grants.createSlackManagerGrants"
+  ],
+  "deploy_targets": [],
+  "head_sha": "2cdc81ecf80d8ac222ae75f626207aa8d8a7ce1a",
+  "impacted_test_count": 4,
+  "impacted_tests": [
+    "packages/shared/src/feature-catalog.test.ts",
+    "server/src/__tests__/instance-settings-cloud-defaults.test.ts",
+    "server/src/services/__tests__",
+    "server/src/services/connectors/slack/setup/manager-grants.test.ts"
+  ],
+  "lists_truncated": false,
+  "reason": "Every selected test is connected to the changed code by CodeMD's deterministic discovery.",
+  "requires_full_suite": false,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/shared/src/feature-catalog.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/shared/src/feature-catalog.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/shared/src/feature-catalog.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "file_convention"
+      ],
+      "test_file": "packages/shared/src/feature-catalog.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/instance-settings-cloud-defaults.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/instance-settings-cloud-defaults.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/connectors/slack/setup/manager-grants.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/connectors/slack/setup/manager-grants.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/connectors/slack/setup/manager-grants.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "server/src/services/connectors/slack/setup/manager-grants.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/instance-settings.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "file_convention"
+      ],
+      "test_file": "server/src/services/__tests__"
+    }
+  ],
+  "unresolved_file_count": 0,
+  "unresolved_files": []
+}
