@@ -1,0 +1,2064 @@
+{
+  "base_sha": "cf33e105ef8618c7986c54ff3696fa1b7614355f",
+  "change_source": "git_trees",
+  "changed_component_count": 5,
+  "changed_components": [
+    "packages",
+    "scripts",
+    "server",
+    "tests",
+    "ui"
+  ],
+  "changed_file_count": 329,
+  "changed_function_count": 516,
+  "changed_functions": [
+    "AgentBasicsDialog.AgentBasicsCharacter",
+    "AgentBasicsDialog.hireAndComplete",
+    "AgentBasicsDialog.retryLoginComputer",
+    "AgentBasicsDialog.submit",
+    "AgentBasicsDialog.switchConnectProvider",
+    "AgentChats.AgentChats",
+    "AgentConfigForm.AdapterLoginPanel",
+    "AgentConfigForm.AgentConfigForm",
+    "AgentConfigForm.resolve",
+    "AgentDetail.AgentDetail",
+    "AgentSkillsTab.EmptyLibraryCard",
+    "AgentSkillsTab.handleReleaseChange",
+    "AgentSkillsTab.handleUnpinAllToLibrary",
+    "AgentSkillsTab.renderRow",
+    "AgentSkillsTab.toggleSkill",
+    "Agents.EnvironmentDescriptor",
+    "Agents.renderAgentEnvironment",
+    "Agents.renderAgentRow",
+    "Agents.renderAgentStatus",
+    "AiProviderSetup.BoundlessGuidanceLinks",
+    "AiProviderSetup.choices",
+    "AiProviderSetup.complete",
+    "AiProviderSetup.selectProvider",
+    "AwsAgentCoreFields.AwsAgentCoreFormState",
+    "AwsAgentCoreFields.copyAgentPrompt",
+    "AwsAgentCoreFields.downloadCloudFormationTemplate",
+    "AwsAgentCoreFields.opt",
+    "AwsAgentCoreHiredAgentPanel.AwsAgentCoreHiredAgentPanelProps",
+    "AwsAgentCoreSkillsNotice.AwsAgentCoreSkillsNoticeProps",
+    "CompanyByocStorageCard.hasLocationChangeFromSaved",
+    "CompanyByocStorageCard.resetDraftFields",
+    "CompanyByocStorageCard.triggerSave",
+    "CompanyEnvironments.buildEnvironmentPayload",
+    "CompanyEnvironments.environmentEditPath",
+    "CompanyEnvironments.isLocalEnvironment",
+    "CompanyEnvironments.readSandboxConfig",
+    "CompanyEnvironments.readSshConfig",
+    "CompanySettings.CompanySettings",
+    "CompanySettings.handleGovernanceChange",
+    "CompanySettings.saveBudgetOwner",
+    "CompanySettings.saveDefaultDecisionOwner",
+    "CompanySettings.syncLogoState",
+    "HireFromAwsAgentCoreDialog.HireFromAwsAgentCoreDialogProps",
+    "HireFromAwsAgentCoreDialog.selectDiscoveredRuntime",
+    "InstanceExperimentalSettings.InstanceExperimentalSettings",
+    "ManagedAiConnectionDetails.routingLabel",
+    "NewAgent.NewAgent",
+    "NewAgentDialog.NewAgentDialog",
+    "QuestionForm.update",
+    "adapter-display-registry.AdapterDisplayInfo",
+    "agent-config-primitives.ChoosePathButton",
+    "agent-conversations.conversationReplay",
+    "agent-conversations.settleConversationTurn",
+    "agent-conversations.undeliveredConversationComments",
+    "agent-filesystem-sandbox.agentTemporaryParent",
+    "agent-filesystem-sandbox.defaultPlaywrightCacheDirectory",
+    "agent-filesystem-sandbox.expose",
+    "agent-filesystem-sandbox.hide",
+    "agent-filesystem-sandbox.installAgentFilesystemSandbox",
+    "agent-harness-verification.assertHarnessTestPassed",
+    "agent-runner-selection.resolveAgentRunnerTaskDriverForCompany",
+    "agent-runner.AgentRunnerAvailability",
+    "agents.granted",
+    "agents.promote",
+    "ai-connection-runtime.cleanup",
+    "ai-connections.AiManagedConnectionSummary",
+    "ai-connections.aiConnectionService",
+    "ai-connections.assertLocalLoginAvailable",
+    "ai-connections.copilotProbeAgentId",
+    "ai-connections.membership",
+    "ai-connections.quotaAccounts",
+    "ai-connections.refreshQuotaCredential",
+    "ai-connections.rows",
+    "app.onError",
+    "app.onListening",
+    "assigned-work-sweep.assignedWorkSweep",
+    "assigned-work-sweep.release",
+    "attention-source-lanes.loadAttentionSourceLanes",
+    "attention-source-lanes.loadFailedRunLane",
+    "attention-source-lanes.loadRecoveryLane",
+    "aws-agentcore-query.awsAgentCoreConnectionsQuery",
+    "aws-agentcore-query.awsAgentCoreConnectionsQueryKey",
+    "aws-agentcore-query.awsAgentCoreRuntimesQueryKey",
+    "aws-agentcore-runtime-profile.AwsAgentCoreRuntimeNativeProviderInput",
+    "aws-agentcore-runtime-profile.AwsAgentCoreRuntimeRunnerProviderProfile",
+    "aws-agentcore-runtime.PreparedAwsAgentCoreRuntime",
+    "aws-agentcore.AwsAgentCoreConnectionsResponse",
+    "aws-agentcore.AwsAgentCoreModelsResponse",
+    "aws-agentcore.AwsAgentCoreRegionEndpoints",
+    "aws-agentcore.AwsAgentCoreRoutesOptions",
+    "aws-agentcore.AwsAgentCoreRuntimesResponse",
+    "aws-agentcore.ParsedAwsAgentCoreRuntimeArn",
+    "billing.resolveManagedOpenAiBilling",
+    "cache-invalidation-bus.attachCacheInvalidationPeerTransport",
+    "cache-invalidation-bus.value",
+    "chat-catalog-contract.ChatCatalogAgentReadiness",
+    "chat-catalog-contract.ChatCatalogCheck",
+    "chat-catalog-contract.ChatCatalogContext",
+    "chat-catalog-contract.ChatCatalogExpectedWorkerCancellation",
+    "chat-catalog-contract.ChatCatalogGrade",
+    "chat-catalog-flow.collection",
+    "chat-catalog-flow.conversation",
+    "chat-catalog-flow.failedRunEvidence",
+    "chat-catalog-flow.runChatCatalogFlow",
+    "chat-catalog-run-policy.assertExpectedWorkerCancellation",
+    "chat-question-card-links.QuestionCardInteraction",
+    "chat-question-card-links.visible",
+    "claimed-run-prefetch.ClaimedRunPrefetchCache",
+    "claimed-run-prefetch.ClaimedRunPrefetchEntry",
+    "claimed-run-prefetch.PostCheckoutReadPrefetch",
+    "claimed-run-prefetch.PostCheckoutReadPrefetchScope",
+    "claimed-run-prefetch.identityPromise",
+    "client.AwsAgentCoreClient",
+    "codex-native-backend.CodexNativeSessionBackendOptions",
+    "company-portability.await",
+    "company-portability.companyPortabilityService",
+    "company-portability.parseGitHubSourceUrl",
+    "company-portability.renderFrontmatter",
+    "connection-management-authz.connectionManagementGuard",
+    "connection-resolver.AuthorizeAwsAgentCoreConnectionInput",
+    "connection-resolver.AuthorizedCompanyAwsAgentCoreConnection",
+    "connection-resolver.Boolean",
+    "context.append",
+    "control-plane-port.ControlPlanePort",
+    "durable-prp-control-plane.DurablePrpCheckpoint",
+    "durable-prp-control-plane.DurablePrpControlPlane",
+    "durable-prp-control-plane.RunnerProcessHandle",
+    "durable-prp-control-plane.release",
+    "durable-prp-control-plane.restoreSessionDirectory",
+    "environment-cleanup-notifications.state",
+    "environment-config.getSandboxProvider",
+    "environment-connection-detail.AwsAgentCoreSavedConnectionSummary",
+    "environment-connection-detail.AwsAgentCoreTopologyInfo",
+    "environment-connection-detail.AzureFoundrySavedConnectionSummary",
+    "environment-connection-detail.AzureFoundryTopologyInfo",
+    "environment-run-orchestrator.EnvironmentRunError",
+    "environment-runtime.acquireRunLease",
+    "environment-runtime.destroyRunLease",
+    "environment-runtime.execute",
+    "environment-runtime.isPendingCleanupWorkerReady",
+    "environment-runtime.realizeWorkspace",
+    "environment-selection.HeartbeatEnvironmentSelectionInput",
+    "environment-selection.selectHeartbeatEnvironment",
+    "environment-support.AdapterEnvironmentSupport",
+    "environment-support.EnvironmentCapabilities",
+    "environment-support.EnvironmentProviderCapability",
+    "environment-support.PluginEnvironmentDriverCapability",
+    "environment-support.PluginLoginTarget",
+    "environment-task-runtime.dispatch",
+    "environment-task-runtime.observe",
+    "environments.assertCanAccessInstanceEnvironments",
+    "environments.assertCanReadInstanceEnvironments",
+    "environments.assertCanReadSecretsForDraftProbe",
+    "environments.assertEnvironmentCompanyAccess",
+    "environments.canReadFullInstanceEnvironment",
+    "environments.environmentService",
+    "external-assistant-consent.act",
+    "external-assistant-consent.gradeViewerConsent",
+    "external-assistant-consent.inspectConsent",
+    "external-assistant-consent.signedInPerson",
+    "external-assistant-consent.writeDenied",
+    "external-personal-secret.PersonalSecretQuestionBinding",
+    "external-personal-secret.PersonalSetupAgent",
+    "external-personal-secret.PrivateFixture",
+    "external-personal-secret.personalSecretGuidance",
+    "external-personal-secret.personalSecretQuestionHandoff",
+    "external-review-wait.listExternalReviewWaits",
+    "feature-catalog.FeatureCatalogEntry",
+    "first-turn-queued-input.firstTurnWakeContextFields",
+    "first-turn-queued-input.firstTurnWakePayloadFields",
+    "foundry-mcp-auth.FoundryRunMcpGrant",
+    "foundry-mcp-auth.FoundryRunMcpTokenClaims",
+    "foundry-mcp-auth.MintedFoundryRunMcpToken",
+    "heartbeat-queue.async",
+    "heartbeat-run-events.finish",
+    "heartbeat.acknowledgeRemoteStop",
+    "heartbeat.appendRunEvent",
+    "heartbeat.cancelRunInternal",
+    "heartbeat.classifyAndPersistRunLiveness",
+    "heartbeat.dispatchPendingNativeStatusWakeups",
+    "identity-budgets-costs.gradeBudget",
+    "identity-company-lifecycle.act",
+    "identity-company-lifecycle.cleanup",
+    "identity-company-lifecycle.gradeCompanyLifecycle",
+    "identity-company-lifecycle.observe",
+    "identity-company-lifecycle.verifyResult",
+    "identity-first-work.Website",
+    "identity-first-work.act",
+    "identity-first-work.actualWebsite",
+    "identity-first-work.gradeFirstWork",
+    "identity-first-work.observe",
+    "identity-new-company-native-proof.NativeProofFailure",
+    "identity-new-company-native-proof.check",
+    "identity-new-company-native-proof.request",
+    "identity-new-company.MemberRow",
+    "identity-new-company.act",
+    "identity-new-company.gradeNewCompany",
+    "identity-new-company.isCompanyCreationFlow",
+    "identity-new-company.restoreOriginalNames",
+    "identity-sidebar-order.gradeSidebarOrder",
+    "index.createWakeQueue",
+    "index.preflightIssueWake",
+    "instance-settings.InstanceSettingsServiceOptions",
+    "instance-settings.computeManagedStateFor",
+    "instance-settings.getRuntimeInstanceId",
+    "instance-settings.isTruthyRuntimeEnvValue",
+    "instance-settings.resolveManagedState",
+    "instance.InstanceExperimentalSettingsWithManaged",
+    "internal-privacy.PrivacyObservation",
+    "internal-privacy.PrivateRecord",
+    "internal-privacy.mainPerson",
+    "internal-privacy.observerPerson",
+    "internal-privacy.personRead",
+    "internal-support.Entity",
+    "internal-support.InternalObservation",
+    "internal-support.checks",
+    "internal-support.location",
+    "internal-support.putDocument",
+    "issue-participation-candidates.archiveReactivationDoneAllowedCondition",
+    "issue-participation-candidates.archiveReactivationInteractionPredicate",
+    "issue-participation-candidates.archiveReactivationOtherHumanCommentFilter",
+    "issue-participation-candidates.archiveReactivationStatusLogFilter",
+    "issue-participation-candidates.archiveReactivationUserMentionFilter",
+    "launch.main",
+    "launch.secret",
+    "launch.wait",
+    "lib.ConformanceError",
+    "lib.Display",
+    "lib.Error",
+    "lib.fmt",
+    "lib.invalid",
+    "main-content-focus.scheduleMainContentFocus",
+    "managed_provider.claude_managed_skills",
+    "managed_provider.durable_event_cursor",
+    "managed_provider.increase_budget",
+    "managed_provider.model_request_count",
+    "managed_provider.usage_snapshot",
+    "managed_provider_backend.CompletionContractBinding",
+    "managed_provider_backend.ManagedProviderKind",
+    "managed_provider_backend.event_id",
+    "managed_provider_backend.event_sequence",
+    "managed_provider_backend.initial_event_sequence",
+    "mod.AwsDynamicAuth",
+    "mod.AzureFoundryProvider",
+    "mod.Drop",
+    "mod.TransientMcpBinding",
+    "mod.TransientRefreshBinding",
+    "mod.WorkerEvent",
+    "mod.drop",
+    "mod.start",
+    "model-display-name.ModelDisplayName",
+    "model.AiConnectionRequirement",
+    "model.aiConnectionDisplayLabel",
+    "model.aiMethodLabel",
+    "model.defaultAiConnectionName",
+    "model.isAiConnectionCompatibleForSelection",
+    "native-completion-feedback.boardPath",
+    "native-completion-feedback.claimPaperclipServiceRecheck",
+    "native-completion-feedback.isPaperclipServiceOutageBlocker",
+    "native-completion-feedback.savedDocumentLinks",
+    "native-controller-recovery.NativeControllerRecoveryWaitingError",
+    "native-deliverable-feedback.publishes",
+    "native-execution-context.NativeExecutionContext",
+    "native-execution-context.remove",
+    "native-execution-input.BuildNativeExecutionInput",
+    "native-execution-input.renderTaskPrompt",
+    "native-execution.NativeExecutionInputV1",
+    "native-execution.NativeExecutionInputV2",
+    "native-execution.NativeModelEnvelopeV3",
+    "native-provider-failure.NativeCodexTurnFailureDiagnostic",
+    "native-provider-failure.NativeOpenCodeTurnFailureDiagnostic",
+    "native-provider-failure.httpStatusField",
+    "native-provider-failure.readNativeModelRejectionDiagnostic",
+    "native-provider-failure.runnerFailureCodeField",
+    "native-provider-pack-admission.refuse",
+    "native-provider-pack-admission.unavailable",
+    "native-question-bridge.registerNativeQuestionCommandTarget",
+    "native-runner-checkpoint-upgrade-header.bytes",
+    "native-runner-checkpoint-upgrade-header.forget",
+    "native-runner-checkpoint-upgrade-header.size",
+    "native-runner-checkpoint.insertMigratedNativeRunnerCheckpoint",
+    "native-runner-checkpoint.loadNativeUnclaimedBootstrapCheckpoint",
+    "native-runner-checkpoint.nativeRunnerCheckpointWriter",
+    "native-runner-checkpoint.restoreNativeRunnerCheckpoint",
+    "native-runner-file-handoff.await",
+    "native-session-executor.NativeCancellationPendingRecoveryError",
+    "native-session-executor.NativeControllerDetachedForRestartError",
+    "native-session-executor.NativeSessionSteeringError",
+    "native-session-executor.SessionAuthorityEpoch",
+    "native-session-executor.await",
+    "native-session-runtime.abort",
+    "native-session-runtime.attach",
+    "native-session-runtime.checkpoint",
+    "native-session-runtime.cleanup",
+    "native-session-runtime.recovery",
+    "native-startup-cleanup.read",
+    "native-usage-accounting.createNativeTurnAccounting",
+    "native-usage-accounting.nativeUsageCostUsd",
+    "native-usage-accounting.snapshot",
+    "native_provider_backend.CommandExecutor",
+    "native_provider_backend.SelectedExecutor",
+    "native_provider_backend.can_reconcile_result_delivery",
+    "native_provider_backend.execute",
+    "native_provider_backend.retained_events",
+    "non-execution-wake.ChatAdmissionWait",
+    "non-execution-wake.isBlockedUnstartedWake",
+    "openapi.OpenAPIRegistry",
+    "openapi.applyNumberChecks",
+    "openapi.applyStringChecks",
+    "openapi.operationKey",
+    "openapi.parametersFromSchema",
+    "opencode-server-driver.await",
+    "opencode-server-driver.finish",
+    "opencode-server-driver.status",
+    "opencode-server-driver.submit",
+    "opencode-server-driver.wait",
+    "paperclip-control-plane-completion.replayPersistedPrpEvents",
+    "paperclip-control-plane-port.PaperclipControlPlanePort",
+    "paperclip-control-plane-port.replayEvents",
+    "paperclip-control-plane-port.work",
+    "paperclip-runner-tool-authority.PaperclipRunnerToolAuthority",
+    "paperclip-runner-tool-authority.apply",
+    "paperclip-runner-tool-authority.audit",
+    "paperclip-runner-tool-authority.await",
+    "paperclip-runner-tool-authority.execute",
+    "plugin-environment-driver.pluginEnvironmentRequiresAgent",
+    "plugin-environment-driver.releaseLease",
+    "plugin-runner-credentials.PreparedPluginRunnerCredentials",
+    "plugin-runner-task.abort",
+    "plugin-runner-task.adoptExistingRunner",
+    "plugin-runner-task.authorityRunId",
+    "plugin-runner-task.authorizeRunnerAdoption",
+    "plugin-runner-task.call",
+    "plugin-secrets-handler.PluginConfigSecretRefBinding",
+    "plugin-secrets-handler.PluginSecretsHandlerOptions",
+    "plugin-secrets-handler.PluginSecretsResolveParams",
+    "plugin-secrets-handler.PluginSecretsService",
+    "plugin-secrets-handler.addRef",
+    "plugin-skill-delivery.remaining",
+    "plugin-skill-delivery.send",
+    "plugin-task-ownership.revoke",
+    "ports.IssueLockWriter",
+    "ports.RecoveryEscalationPort",
+    "ports.WakeAdmissionReader",
+    "ports.WakeAdmissionWriter",
+    "ports.WakeQueueHost",
+    "postgres.coalesceIntoActiveExecutionRun",
+    "postgres.createPostgresIssueWakeAdmission",
+    "postgres.finalizePromotedWake",
+    "postgres.insertNewDeferredWake",
+    "postgres.insertQueuedRun",
+    "privileged-developer-labs.act",
+    "privileged-developer-labs.fixtureBoundary",
+    "privileged-developer-labs.gradeComponentReference",
+    "privileged-developer-labs.gradeInteractionFixture",
+    "privileged-developer-labs.setup",
+    "project.validateProjectWorkspace",
+    "prompt_input.Ok",
+    "prompt_input.Some",
+    "prompt_input.append_structured_continuation_events",
+    "prompt_input.extract_messages_from_continuation_json",
+    "prompt_input.format_continuation_message_for_foundry",
+    "provider-api-placement.ProviderApiPlacement",
+    "provider_backend.CodexAccountingOrigin",
+    "provider_backend.ProviderEventIdentity",
+    "provider_backend.invalid_tool_call_result",
+    "provider_backend.receipt_limit_deadline_after",
+    "provider_backend.serialize_provider_state",
+    "provider_failure.Some",
+    "provider_failure.classifies_azure_foundry_rate_limit_exceeded_as_transient_rate_limit",
+    "provider_failure.codex_startup_keeps_provider_fields_without_response_bodies_or_credentials",
+    "provider_failure.unknown_codex_startup_errors_keep_bounded_unicode_text",
+    "provider_failure.validated_provider_failure",
+    "queue.claimQueuedRun",
+    "queue.createHeartbeatQueue",
+    "queue.releaseRunClaimedJustBeforeSuppression",
+    "queue.resumeQueuedRuns",
+    "queue.settle",
+    "registry.execute",
+    "registry.testEnvironment",
+    "responsibilities-disabled.responsibilitiesOffGuidance",
+    "responsibility-tools.awaiting",
+    "responsibility-tools.summary",
+    "review-wait.readInheritedReviewsForKeys",
+    "routine-tools.callCoordinationTool",
+    "routine-tools.schedules",
+    "run-failure-diagnostics.text",
+    "run-lifecycle.appendRunEvent",
+    "run-lifecycle.classifyAndPersistRunLiveness",
+    "run-lifecycle.createHeartbeatLifecycle",
+    "run-lifecycle.finalizeIssueCommentPolicy",
+    "run-lifecycle.findLatestCompletedFinalAgentMessage",
+    "run-output.createHeartbeatRunOutput",
+    "run-output.flushOutputProgress",
+    "run-output.handle",
+    "run-output.onAdapterEvent",
+    "run-output.onAdapterEventBatch",
+    "runner-execution-driver.RunnerExecutionDriver",
+    "runner-provider-launch.PreparedRunnerProviderLaunch",
+    "runner-provider-launch.RunnerProviderLaunchEnvironment",
+    "runner-provider-launch.RunnerProviderLaunchRequirements",
+    "runner-provider-launch.reject",
+    "runner.CommandExecution",
+    "runner.CommandLifecycle",
+    "runner.connection_attempt_deadline",
+    "runner.reconnect_delay",
+    "runner.result",
+    "runnerd-codex-transport.close",
+    "runnerd-codex-transport.deadline",
+    "runnerd-codex-transport.done",
+    "runnerd-codex-transport.operation",
+    "runnerd-codex-transport.value",
+    "runtime-agent-keys.KeyRow",
+    "runtime-agent-keys.act",
+    "runtime-agent-keys.cleanup",
+    "runtime-agent-keys.gradeAgentKey",
+    "runtime-agent-keys.observe",
+    "runtime-agents.gradeRuntimeAgents",
+    "runtime-agents.hiringDeniedPermissions",
+    "runtime-delegation.completeLaunchBrief",
+    "runtime-delegation.gradeDelegation",
+    "runtime-delegation.launchPageReflectsBrief",
+    "runtime-discard.contactDetails",
+    "runtime-discard.documentContactRemoved",
+    "runtime-discard.gradeDiscard",
+    "runtime-discard.promptCarries",
+    "runtime-discard.replyLinkHrefs",
+    "runtime-execution.HeartbeatRuntimeExecutionInput",
+    "runtime-execution.NativeSessionResumeScheduledError",
+    "runtime-execution.NativeWorkspaceFinalizeScheduledError",
+    "runtime-independent-review.act",
+    "runtime-independent-review.cleanup",
+    "runtime-independent-review.gradeIndependentReview",
+    "runtime-independent-review.observe",
+    "runtime-independent-review.verifyResult",
+    "runtime-infrastructure.answerDuringContinuation",
+    "runtime-infrastructure.freshContinuationRecord",
+    "runtime-infrastructure.gradeInfrastructureRecovery",
+    "runtime-infrastructure.nativeInfrastructureLoss",
+    "runtime-infrastructure.readSourceRecoveryRecord",
+    "runtime-managed-profile.gradeManagedProfile",
+    "runtime-mode.NativeRuntimeEligibilityError",
+    "runtime-preview.PreviewWorkspace",
+    "runtime-preview.act",
+    "runtime-preview.gradePreview",
+    "runtime-preview.sameUrl",
+    "runtime-preview.verifyResult",
+    "runtime-resume.PhaseComment",
+    "runtime-resume.gradeResumeAgent",
+    "runtime-resume.heldRequestCards",
+    "runtime-resume.sourcePhase",
+    "runtime-resume.verifyHeldRequestCard",
+    "runtime-retirement.act",
+    "runtime-retirement.gradeRetirement",
+    "runtime-retirement.observe",
+    "runtime-retirement.verifyResult",
+    "runtime-retirement.verifySetup",
+    "runtime-selection-fast-commit.FastWarmNativeRuntimeSelectionInput",
+    "runtime-selection-fast-commit.FusedWarmExecutionStartInput",
+    "runtime-selection.HeartbeatRuntimeSelectionInput",
+    "runtime-session.gradeSessionReset",
+    "runtime-support.InstructionFile",
+    "runtime-support.RuntimeAgent",
+    "runtime-support.RuntimeObservation",
+    "runtime-support.agentProfileIdentity",
+    "runtime-support.openRuntimeAgentProfile",
+    "server-utils.RunProcessResult",
+    "service.getAgent",
+    "session-preparation.HeartbeatSessionPreparationInput",
+    "session-preparation.prepareHeartbeatSession",
+    "setup.BuildAwsAgentCoreRoleSetupInput",
+    "sigv4.AwsEventStreamDecoder",
+    "sigv4.Drop",
+    "sigv4.Some",
+    "sigv4.drop",
+    "sigv4.hmac_sha256",
+    "sigv4.sha256_hex",
+    "status-arbiter.NativeStatusDecision",
+    "sts-credential-cache.AwsStsCredentialCache",
+    "sts-credential-cache.assumeRole",
+    "sts-credential-cache.assumeRoleWithWebIdentity",
+    "sts-credential-cache.await",
+    "task-markdown.fenceTaskText",
+    "task-workspace-access.assertExecutionWorkspaceRecordAccess",
+    "transport.FnOnce",
+    "transport.ParsedWsUrl",
+    "transport.ResolvedWsTarget",
+    "transport.parse_ws_url",
+    "transport.request_url",
+    "types.WakeQueueApplicationError",
+    "useAwsAgentcoreEnabled.useAwsAgentcoreEnabled",
+    "utils.count",
+    "warm-attempt-preload-builders.flush",
+    "warm-attempt-preload.DbWorkspaceProvidersCacheState",
+    "warm-attempt-preload.WarmAttemptWave2Result",
+    "warm-attempt-sidecar.WarmAttemptWave1SidecarResult",
+    "warm-budget-reservation.WarmPrestartedBudgetReservation",
+    "warm-plugin-skill-access.PrefetchedPluginAssetRun",
+    "warm-prepare-speculation.dispose",
+    "warm-prepare-speculation.transferAiRuntimeOwnership",
+    "warm-turn-prepare-cache.WarmTurnExecutionConfigurationSnapshot",
+    "warm-turn-prepare-cache.WarmTurnPrepareCache",
+    "workload-identity.beginRotation",
+    "workload-identity.completeRotation",
+    "workload-identity.describe",
+    "workload-identity.emergencyRotation",
+    "workload-identity.resetWorkloadIdentityKeyCacheForTests",
+    "workspace-preparation.HeartbeatWorkspacePreparationInput",
+    "workspace-preparation.RetryWorkspaceRefused",
+    "workspace-preparation.assertOwned",
+    "workspace-preparation.prepareHeartbeatWorkspace",
+    "workspaces.buildWorkspaceConfigFreshnessOperation",
+    "workspaces.fail",
+    "workspaces.resolveExecutionWorkspaceBranchOwnership",
+    "workspaces.stripConfiguredModelFromSessionParams",
+    "workspaces.stripPaperclipSessionMetadataFromSessionParams"
+  ],
+  "deploy_targets": [],
+  "head_sha": "7e881431cf41ba9d34e0cc923941c92a5bafaac0",
+  "impacted_test_count": 98,
+  "impacted_tests": [
+    "packages/adapter-utils/src/billing.test.ts",
+    "packages/adapter-utils/src/paperclip-runner-lifecycle-default.test.ts",
+    "packages/paperclip-runner/src/backends/runtime-context.test.ts",
+    "packages/paperclip-runner/src/control-plane/durable-prp-control-plane.test.ts",
+    "packages/paperclip-runner/src/drivers/dot/runnerd-dot-driver.test.ts",
+    "packages/paperclip-runner/src/drivers/muse/runnerd-muse-driver.test.ts",
+    "packages/paperclip-runner/src/drivers/opencode/opencode-server-driver.test.ts",
+    "packages/paperclip-runner/src/live/runnerd-codex-transport-attach-overlap.test.ts",
+    "packages/paperclip-runner/src/live/runnerd-codex-transport.test.ts",
+    "packages/paperclip-runner/src/live/runnerd-startup-and-restore-terminal.test.ts",
+    "packages/paperclip-runner/src/live/warm-runner-attach-rtt.test.ts",
+    "packages/shared/src/__tests__",
+    "packages/shared/src/feature-catalog.test.ts",
+    "server/src/__tests__/agent-configuration-save.test.ts",
+    "server/src/__tests__/agent-conversations.test.ts",
+    "server/src/__tests__/agent-permissions-routes.test.ts",
+    "server/src/__tests__/ai-connections.test.ts",
+    "server/src/__tests__/assigned-work-invariant.test.ts",
+    "server/src/__tests__/attention-external-wait-agent-filter.test.ts",
+    "server/src/__tests__/aws-agentcore.routes.test.ts",
+    "server/src/__tests__/board-access-denial.test.ts",
+    "server/src/__tests__/environment-runtime.test.ts",
+    "server/src/__tests__/external-review-wait-shortcircuit.test.ts",
+    "server/src/__tests__/heartbeat-native-reviewed-chat-resume.test.ts",
+    "server/src/__tests__/heartbeat-paused-assignee-new-task.test.ts",
+    "server/src/__tests__/instance-settings-service.test.ts",
+    "server/src/__tests__/issue-priority-candidates.test.ts",
+    "server/src/__tests__/native-terminal-state-readers.test.ts",
+    "server/src/__tests__/openapi-routes.test.ts",
+    "server/src/__tests__/perf/warm-turn-staging-rtt.perf.test.ts",
+    "server/src/__tests__/plugin-runner-task-cleanup-recovery.integration.test.ts",
+    "server/src/__tests__/plugin-secrets-handler.test.ts",
+    "server/src/__tests__/responsibility-tools.test.ts",
+    "server/src/__tests__/routine-tools.test.ts",
+    "server/src/__tests__/warm-env-selection-r3-fastpath.test.ts",
+    "server/src/__tests__/warm-prepare-env-r2-fastpath.test.ts",
+    "server/src/__tests__/warm-prp-fast-turn-statements.test.ts",
+    "server/src/__tests__/warm-prp-submit-r3.test.ts",
+    "server/src/__tests__/workload-identity.test.ts",
+    "server/src/modules/wake-queue/adapters/postgres.test.ts",
+    "server/src/modules/wake-queue/application/use-cases.test.ts",
+    "server/src/modules/wake-queue/domain/context.test.ts",
+    "server/src/services/__tests__/run-failure-short-secret-redaction.test.ts",
+    "server/src/services/aws-agentcore/aws-agentcore.test.ts",
+    "server/src/services/heartbeat/queue.test.ts",
+    "server/src/services/heartbeat/recovery.test.ts",
+    "server/src/services/heartbeat/run-output.test.ts",
+    "server/src/services/heartbeat/task-markdown.test.ts",
+    "server/src/services/heartbeat/warm-prepare-speculation.test.ts",
+    "server/src/services/heartbeat/workspace-preparation.test.ts",
+    "server/src/services/heartbeat/workspaces.test.ts",
+    "server/src/services/native-runtime/historical-task-questions.test.ts",
+    "server/src/services/native-runtime/native-completion-feedback.test.ts",
+    "server/src/services/native-runtime/native-deliverable-feedback.test.ts",
+    "server/src/services/native-runtime/native-execution-input.test.ts",
+    "server/src/services/native-runtime/native-provider-failure.test.ts",
+    "server/src/services/native-runtime/native-runner-checkpoint-save.test.ts",
+    "server/src/services/native-runtime/native-session-executor.test.ts",
+    "server/src/services/native-runtime/native-tool-catalog-fallback.test.ts",
+    "server/src/services/native-runtime/paperclip-control-plane-port.test.ts",
+    "server/src/services/native-runtime/paperclip-runner-tool-authority.test.ts",
+    "server/src/services/native-runtime/plugin-runner-task-activation-overlap.test.ts",
+    "server/src/services/native-runtime/plugin-skill-delivery.test.ts",
+    "server/src/services/native-runtime/provider-api-placement.test.ts",
+    "server/src/services/native-runtime/runner-api.test.ts",
+    "server/src/services/native-runtime/status-arbiter.test.ts",
+    "server/src/services/remote-workspaces.integration.test.ts",
+    "tests/runner-e2e/agent-filesystem-sandbox.test.ts",
+    "tests/runner-e2e/catalog.ts",
+    "tests/runner-e2e/chat-catalog-domains/external-personal-secret.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-company-lifecycle.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-new-company-native.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-observability.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-onboarding-work.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/internal-privacy-share.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/internal-website-delivery.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/internal.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/privileged-oracles.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-delegation.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-discard.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-independent-review.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-infrastructure.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-managed-profile.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-preview.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-resume.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-retirement.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-session.test.ts",
+    "tests/runner-e2e/chat-catalog-failure-retirement.test.ts",
+    "tests/runner-e2e/chat-catalog-history.test.ts",
+    "tests/runner-e2e/chat-catalog-run-policy.test.ts",
+    "tests/runner-e2e/chat-flow.test.ts",
+    "tests/runner-e2e/chat-question-card-links.test.ts",
+    "ui/src/components/aws-agentcore/aws-agentcore-hire-and-settings.test.tsx",
+    "ui/src/components/onboarding/OnboardingGatewaySetup.test.tsx",
+    "ui/src/components/task-chat/InteractionQuestionForm.pattern.test.tsx",
+    "ui/src/lib/environment-connection-detail.test.ts",
+    "ui/src/lib/main-content-focus.test.ts",
+    "ui/src/pages/AgentChats.test.tsx"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/adapter-utils/src/billing.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/adapter-utils/src/billing.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/adapter-utils/src/paperclip-runner-lifecycle-default.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/adapter-utils/src/paperclip-runner-lifecycle-default.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/backends/runtime-context.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/paperclip-runner/src/backends/runtime-context.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/control-plane/durable-prp-control-plane.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/paperclip-runner/src/control-plane/durable-prp-control-plane.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/control-plane/durable-prp-control-plane.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "packages/paperclip-runner/src/drivers/dot/runnerd-dot-driver.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/drivers/opencode/opencode-server-driver.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/paperclip-runner/src/drivers/opencode/opencode-server-driver.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/drivers/opencode/opencode-server-driver.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/runner-e2e/catalog.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/live/runnerd-codex-transport-attach-overlap.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/paperclip-runner/src/live/runnerd-codex-transport-attach-overlap.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/live/runnerd-codex-transport.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/paperclip-runner/src/live/runnerd-codex-transport.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/live/runnerd-codex-transport.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "server/src/services/native-runtime/native-tool-catalog-fallback.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/live/runnerd-startup-and-restore-terminal.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/paperclip-runner/src/live/runnerd-startup-and-restore-terminal.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/live/warm-runner-attach-rtt.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "packages/paperclip-runner/src/live/warm-runner-attach-rtt.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "packages/paperclip-runner/src/native-session-runtime.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "packages/paperclip-runner/src/drivers/muse/runnerd-muse-driver.test.ts"
+    },
+    {
+      "changed_file_count": 4,
+      "changed_files": [
+        "packages/shared/src/ai-provider-routing.ts",
+        "packages/shared/src/app-definitions.generated.ts",
+        "packages/shared/src/aws-agentcore.ts",
+        "packages/shared/src/index.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "file_convention"
+      ],
+      "test_file": "packages/shared/src/__tests__"
+    },
+    {
+      "changed_file_count": 2,
+      "changed_files": [
+        "packages/shared/src/feature-catalog.test.ts",
+        "packages/shared/src/feature-catalog.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test",
+        "file_convention"
+      ],
+      "test_file": "packages/shared/src/feature-catalog.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/agent-configuration-save.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/agent-configuration-save.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/agent-conversations.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/agent-conversations.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/agent-permissions-routes.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/agent-permissions-routes.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/assigned-work-invariant.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/assigned-work-invariant.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/attention-external-wait-agent-filter.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/attention-external-wait-agent-filter.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/aws-agentcore.routes.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/aws-agentcore.routes.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/board-access-denial.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/board-access-denial.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/external-review-wait-shortcircuit.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/external-review-wait-shortcircuit.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/heartbeat-native-reviewed-chat-resume.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/heartbeat-native-reviewed-chat-resume.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/heartbeat-paused-assignee-new-task.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/heartbeat-paused-assignee-new-task.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/instance-settings-service.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/instance-settings-service.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/issue-priority-candidates.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/issue-priority-candidates.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/native-terminal-state-readers.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/native-terminal-state-readers.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/openapi-routes.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/openapi-routes.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/perf/warm-turn-staging-rtt.perf.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/perf/warm-turn-staging-rtt.perf.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/plugin-runner-task-cleanup-recovery.integration.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/plugin-runner-task-cleanup-recovery.integration.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/plugin-secrets-handler.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/plugin-secrets-handler.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/responsibility-tools.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/responsibility-tools.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/routine-tools.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/routine-tools.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/warm-env-selection-r3-fastpath.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/warm-env-selection-r3-fastpath.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/warm-prepare-env-r2-fastpath.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/warm-prepare-env-r2-fastpath.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/warm-prp-fast-turn-statements.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/warm-prp-fast-turn-statements.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/warm-prp-submit-r3.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/warm-prp-submit-r3.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/__tests__/workload-identity.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/__tests__/workload-identity.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/modules/wake-queue/adapters/postgres.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/modules/wake-queue/adapters/postgres.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/modules/wake-queue/adapters/postgres.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "server/src/modules/wake-queue/adapters/postgres.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/modules/wake-queue/application/ports.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "server/src/modules/wake-queue/application/use-cases.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/modules/wake-queue/application/use-cases.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/modules/wake-queue/application/use-cases.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/modules/wake-queue/domain/context.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/modules/wake-queue/domain/context.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/__tests__/run-failure-short-secret-redaction.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/__tests__/run-failure-short-secret-redaction.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/ai-connections.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "server/src/__tests__/ai-connections.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/aws-agentcore/aws-agentcore.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/aws-agentcore/aws-agentcore.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/environment-runtime.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "server/src/__tests__/environment-runtime.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/heartbeat.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "server/src/services/heartbeat/recovery.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/heartbeat/queue.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/heartbeat/queue.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/heartbeat/run-output.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/heartbeat/run-output.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/heartbeat/task-markdown.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/heartbeat/task-markdown.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/heartbeat/warm-prepare-speculation.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/heartbeat/warm-prepare-speculation.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/heartbeat/workspace-preparation.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/heartbeat/workspace-preparation.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/heartbeat/workspaces.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/heartbeat/workspaces.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/historical-task-questions.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/historical-task-questions.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/native-completion-feedback.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/native-completion-feedback.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/native-deliverable-feedback.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/native-deliverable-feedback.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/native-execution-input.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/native-execution-input.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/native-provider-failure.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/native-provider-failure.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/native-runner-checkpoint-save.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/native-runner-checkpoint-save.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/native-session-executor.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/native-session-executor.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/paperclip-control-plane-port.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/paperclip-control-plane-port.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/paperclip-runner-tool-authority.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/paperclip-runner-tool-authority.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/plugin-runner-task-activation-overlap.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/plugin-runner-task-activation-overlap.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/plugin-skill-delivery.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/plugin-skill-delivery.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/provider-api-placement.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/provider-api-placement.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/runner-api.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/runner-api.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/native-runtime/status-arbiter.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/native-runtime/status-arbiter.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "server/src/services/remote-workspaces.integration.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "server/src/services/remote-workspaces.integration.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/agent-filesystem-sandbox.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/agent-filesystem-sandbox.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/external-personal-secret.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/external-personal-secret.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/identity-company-lifecycle.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/identity-company-lifecycle.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/identity-new-company-native.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/identity-new-company-native.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/identity-observability.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/identity-observability.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/identity-onboarding-work.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/identity-onboarding-work.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/internal-privacy-share.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/internal-privacy-share.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/internal-website-delivery.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/internal-website-delivery.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/internal.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/internal.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/privileged-oracles.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/privileged-oracles.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-delegation.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-delegation.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-discard.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-discard.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-independent-review.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-independent-review.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-infrastructure.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-infrastructure.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-managed-profile.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-managed-profile.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-preview.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-preview.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-resume.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-resume.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-retirement.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-retirement.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-domains/runtime-session.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-domains/runtime-session.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-failure-retirement.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-failure-retirement.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-history.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-history.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-catalog-run-policy.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-catalog-run-policy.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-flow.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-flow.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/runner-e2e/chat-question-card-links.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/runner-e2e/chat-question-card-links.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "ui/src/components/aws-agentcore/aws-agentcore-hire-and-settings.test.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "ui/src/components/aws-agentcore/aws-agentcore-hire-and-settings.test.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "ui/src/components/onboarding/OnboardingGatewaySetup.test.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "ui/src/components/onboarding/OnboardingGatewaySetup.test.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "ui/src/components/task-chat/InteractionQuestionForm.pattern.test.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "ui/src/components/task-chat/InteractionQuestionForm.pattern.test.tsx"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "ui/src/lib/environment-connection-detail.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "ui/src/lib/environment-connection-detail.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "ui/src/lib/main-content-focus.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "ui/src/lib/main-content-focus.test.ts"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "ui/src/pages/AgentChats.test.tsx"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "ui/src/pages/AgentChats.test.tsx"
+    }
+  ],
+  "unresolved_file_count": 215,
+  "unresolved_files": [
+    "packages/adapter-utils/src/billing.ts",
+    "packages/adapter-utils/src/server-utils.ts",
+    "packages/paperclip-runner/runner/crates/runner-core/src/aws_agentcore_runtime_provider/mod.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/aws_agentcore_runtime_provider/sigv4.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/azure_foundry_provider/mod.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/azure_foundry_provider/prompt_input.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/durable/runner.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/durable/transport.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/lib.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/managed_provider.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/managed_provider_backend.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/native_provider_backend.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/provider_backend.rs",
+    "packages/paperclip-runner/runner/crates/runner-core/src/provider_failure.rs",
+    "packages/paperclip-runner/src/backends/codex-native-backend.ts",
+    "packages/paperclip-runner/src/contracts/completion-result.ts",
+    "packages/paperclip-runner/src/contracts/control-plane-port.ts",
+    "packages/paperclip-runner/src/contracts/native-execution.ts",
+    "packages/paperclip-runner/src/control-plane/runner-execution-driver.ts",
+    "packages/paperclip-runner/src/drivers/claude-managed/environment.ts",
+    "packages/paperclip-runner/src/live/runner-provider-launch.ts",
+    "packages/paperclip-runner/src/protocol-actions/list-routines.ts",
+    "packages/paperclip-runner/src/protocol-actions/update-routine.ts",
+    "packages/paperclip-runner/src/protocol/generated/schema-bundle.ts",
+    "packages/shared/src/agent-runner.test.ts",
+    "packages/shared/src/agent-runner.ts",
+    "packages/shared/src/ai-connections.ts",
+    "packages/shared/src/app-definitions.test.ts",
+    "packages/shared/src/app-definitions.ts",
+    "packages/shared/src/environment-support.ts",
+    "packages/shared/src/types/instance.ts",
+    "packages/shared/src/validators/instance.ts",
+    "packages/shared/src/validators/project-workspace-source.test.ts",
+    "packages/shared/src/validators/project.ts",
+    "scripts/ingest-app-definitions.mjs",
+    "server/src/__tests__/helpers/heartbeat-queue.ts",
+    "server/src/adapters/registry.ts",
+    "server/src/app.ts",
+    "server/src/modules/wake-queue/application/types.ts",
+    "server/src/modules/wake-queue/application/use-cases.ts",
+    "server/src/modules/wake-queue/domain/context.ts",
+    "server/src/modules/wake-queue/index.ts",
+    "server/src/routes/agents.ts",
+    "server/src/routes/ai-connections.ts",
+    "server/src/routes/aws-agentcore.ts",
+    "server/src/routes/connection-management-authz.ts",
+    "server/src/routes/environments.ts",
+    "server/src/routes/foundry-mcp.ts",
+    "server/src/routes/openapi.ts",
+    "server/src/services/agent-conversations.ts",
+    "server/src/services/agent-harness-verification.ts",
+    "server/src/services/agent-runner-selection.ts",
+    "server/src/services/ai-connection-runtime.ts",
+    "server/src/services/ai-provider-routing.ts",
+    "server/src/services/attention-source-lanes.ts",
+    "server/src/services/aws-agentcore/client.ts",
+    "server/src/services/aws-agentcore/connection-resolver.ts",
+    "server/src/services/aws-agentcore/environment-hydration.ts",
+    "server/src/services/aws-agentcore/index.ts",
+    "server/src/services/aws-agentcore/setup.ts",
+    "server/src/services/aws-agentcore/sigv4.ts",
+    "server/src/services/aws-agentcore/sts-credential-cache.ts",
+    "server/src/services/cache-invalidation-bus.ts",
+    "server/src/services/chat-channels/github/review-wait.ts",
+    "server/src/services/chat-channels/run-origin.ts",
+    "server/src/services/company-portability.ts",
+    "server/src/services/environment-cleanup-notifications.ts",
+    "server/src/services/environment-config.ts",
+    "server/src/services/environment-run-orchestrator.ts",
+    "server/src/services/environment-task-runtime.ts",
+    "server/src/services/environments.ts",
+    "server/src/services/heartbeat-run-events-sql.ts",
+    "server/src/services/heartbeat-run-events.ts",
+    "server/src/services/heartbeat/chat-control-dispatch-fast-gate.ts",
+    "server/src/services/heartbeat/claimed-run-prefetch.ts",
+    "server/src/services/heartbeat/environment-selection.ts",
+    "server/src/services/heartbeat/external-provider.ts",
+    "server/src/services/heartbeat/plugin-task-cleanup-wait.ts",
+    "server/src/services/heartbeat/queue.ts",
+    "server/src/services/heartbeat/remote-workspace-source.ts",
+    "server/src/services/heartbeat/run-lifecycle.ts",
+    "server/src/services/heartbeat/run-output.ts",
+    "server/src/services/heartbeat/runtime-execution.ts",
+    "server/src/services/heartbeat/runtime-selection-fast-commit.ts",
+    "server/src/services/heartbeat/runtime-selection.ts",
+    "server/src/services/heartbeat/session-preparation.ts",
+    "server/src/services/heartbeat/task-markdown.ts",
+    "server/src/services/heartbeat/warm-attempt-preload-builders.ts",
+    "server/src/services/heartbeat/warm-attempt-preload.ts",
+    "server/src/services/heartbeat/warm-attempt-sidecar.ts",
+    "server/src/services/heartbeat/warm-budget-reservation.ts",
+    "server/src/services/heartbeat/warm-prepare-speculation.ts",
+    "server/src/services/heartbeat/warm-turn-prepare-cache.ts",
+    "server/src/services/heartbeat/workspace-preparation.ts",
+    "server/src/services/heartbeat/workspaces.ts",
+    "server/src/services/instance-settings.ts",
+    "server/src/services/issue-list-candidates.ts",
+    "server/src/services/issue-participation-candidates.ts",
+    "server/src/services/issue-updated-candidates.ts",
+    "server/src/services/issue-updated-delta-candidates.ts",
+    "server/src/services/native-runtime/aws-agentcore-runtime-profile.ts",
+    "server/src/services/native-runtime/aws-agentcore-runtime.ts",
+    "server/src/services/native-runtime/chat-session-guides.ts",
+    "server/src/services/native-runtime/external-review-wait.ts",
+    "server/src/services/native-runtime/first-turn-queued-input.ts",
+    "server/src/services/native-runtime/foundry-mcp-auth.ts",
+    "server/src/services/native-runtime/native-completion-feedback.ts",
+    "server/src/services/native-runtime/native-controller-recovery.ts",
+    "server/src/services/native-runtime/native-deliverable-feedback.ts",
+    "server/src/services/native-runtime/native-execution-context.ts",
+    "server/src/services/native-runtime/native-execution-input.ts",
+    "server/src/services/native-runtime/native-provider-failure.ts",
+    "server/src/services/native-runtime/native-provider-pack-admission.ts",
+    "server/src/services/native-runtime/native-question-bridge.ts",
+    "server/src/services/native-runtime/native-recovery-wait-codes.ts",
+    "server/src/services/native-runtime/native-runner-checkpoint-settled-save.ts",
+    "server/src/services/native-runtime/native-runner-checkpoint-upgrade-header.ts",
+    "server/src/services/native-runtime/native-runner-checkpoint.ts",
+    "server/src/services/native-runtime/native-runner-file-handoff.ts",
+    "server/src/services/native-runtime/native-session-executor.ts",
+    "server/src/services/native-runtime/native-startup-cleanup.ts",
+    "server/src/services/native-runtime/native-usage-accounting.ts",
+    "server/src/services/native-runtime/native-warm-capability.ts",
+    "server/src/services/native-runtime/paperclip-control-plane-checkpoint-fast.ts",
+    "server/src/services/native-runtime/paperclip-control-plane-completion.ts",
+    "server/src/services/native-runtime/paperclip-control-plane-port.ts",
+    "server/src/services/native-runtime/paperclip-runner-tool-authority.ts",
+    "server/src/services/native-runtime/plugin-runner-credentials.ts",
+    "server/src/services/native-runtime/plugin-runner-task.ts",
+    "server/src/services/native-runtime/plugin-skill-delivery.ts",
+    "server/src/services/native-runtime/provider-api-placement.ts",
+    "server/src/services/native-runtime/provider-profile.ts",
+    "server/src/services/native-runtime/runtime-mode.ts",
+    "server/src/services/native-runtime/status-arbiter.ts",
+    "server/src/services/native-runtime/warm-plugin-skill-access.ts",
+    "server/src/services/plugin-environment-driver.ts",
+    "server/src/services/plugin-secrets-handler.ts",
+    "server/src/services/plugin-task-ownership.ts",
+    "server/src/services/recovery/assigned-work-sweep.ts",
+    "server/src/services/recovery/service.ts",
+    "server/src/services/responsibilities-disabled.ts",
+    "server/src/services/responsibility-tools.ts",
+    "server/src/services/routine-tools.ts",
+    "server/src/services/run-failure-diagnostics.ts",
+    "server/src/services/task-workspace-access.ts",
+    "server/src/services/workload-identity.ts",
+    "tests/runner-e2e/agent-filesystem-sandbox.ts",
+    "tests/runner-e2e/chat-catalog-contract.ts",
+    "tests/runner-e2e/chat-catalog-domains/external-assistant-consent.ts",
+    "tests/runner-e2e/chat-catalog-domains/external-personal-secret.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-budgets-costs.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-company-lifecycle.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-first-work.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-new-company-native-proof.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-new-company-native.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-new-company.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-observability.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-private-browser-steps.ts",
+    "tests/runner-e2e/chat-catalog-domains/identity-sidebar-order.ts",
+    "tests/runner-e2e/chat-catalog-domains/internal-privacy.ts",
+    "tests/runner-e2e/chat-catalog-domains/internal-support.ts",
+    "tests/runner-e2e/chat-catalog-domains/internal-website-delivery.ts",
+    "tests/runner-e2e/chat-catalog-domains/linked-page-controls.test.ts",
+    "tests/runner-e2e/chat-catalog-domains/privileged-developer-labs.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-agent-keys.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-agents.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-delegation.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-discard.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-independent-review.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-infrastructure.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-managed-profile.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-preview.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-resume.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-retirement.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-session.ts",
+    "tests/runner-e2e/chat-catalog-domains/runtime-support.ts",
+    "tests/runner-e2e/chat-catalog-flow.ts",
+    "tests/runner-e2e/chat-catalog-run-policy.ts",
+    "tests/runner-e2e/chat-flow.ts",
+    "tests/runner-e2e/chat-question-card-links.ts",
+    "tests/runner-e2e/launch.ts",
+    "tests/runner-e2e/non-execution-wake.ts",
+    "ui/src/adapters/adapter-display-registry.ts",
+    "ui/src/api/aws-agentcore.ts",
+    "ui/src/api/storage-backends.ts",
+    "ui/src/components/AdapterMark.tsx",
+    "ui/src/components/AgentConfigForm.tsx",
+    "ui/src/components/CompanyByocStorageCard.tsx",
+    "ui/src/components/NewAgentDialog.tsx",
+    "ui/src/components/agent-config-primitives.tsx",
+    "ui/src/components/ai-connections/AiProviderSetup.tsx",
+    "ui/src/components/ai-connections/AwsAgentCoreFields.tsx",
+    "ui/src/components/ai-connections/ManagedAiConnectionDetails.tsx",
+    "ui/src/components/ai-connections/model.ts",
+    "ui/src/components/aws-agentcore/AwsAgentCoreHiredAgentPanel.tsx",
+    "ui/src/components/aws-agentcore/AwsAgentCoreSkillsNotice.tsx",
+    "ui/src/components/aws-agentcore/HireFromAwsAgentCoreDialog.tsx",
+    "ui/src/components/new-agent/AgentBasicsDialog.tsx",
+    "ui/src/components/onboarding/OnboardingGatewaySetup.tsx",
+    "ui/src/components/task-chat/InteractionQuestionForm.tsx",
+    "ui/src/components/task-chat/QuestionForm.tsx",
+    "ui/src/hooks/useAwsAgentcoreEnabled.ts",
+    "ui/src/lib/aws-agentcore-query.ts",
+    "ui/src/lib/environment-connection-detail.ts",
+    "ui/src/lib/main-content-focus.ts",
+    "ui/src/lib/model-display-name.ts",
+    "ui/src/lib/utils.ts",
+    "ui/src/pages/AgentChats.tsx",
+    "ui/src/pages/AgentDetail.tsx",
+    "ui/src/pages/Agents.tsx",
+    "ui/src/pages/CompanyEnvironments.tsx",
+    "ui/src/pages/CompanySettings.tsx",
+    "ui/src/pages/InstanceExperimentalSettings.tsx",
+    "ui/src/pages/NewAgent.tsx",
+    "ui/src/pages/agent-skills/AgentSkillsTab.tsx"
+  ]
+}
